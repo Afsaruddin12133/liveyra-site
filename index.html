@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liveyra | Live Streaming App Development, Hosting &amp; Maintenance</title>
+<meta name="description" content="Liveyra (by AT TECH) builds, hosts and maintains white-label live streaming apps: video and audio live rooms, PK battles, virtual gifting, self-hosted LiveKit servers and monthly maintenance. Based in Bangladesh.">
+<link rel="canonical" href="https://liveyra.com/">
+<link rel="icon" href="/assets/liveyra-logo-32.png">
+<link rel="apple-touch-icon" href="/assets/liveyra-logo-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Liveyra: We Build, Host &amp; Maintain Live Streaming Apps">
+<meta property="og:description" content="White-label live streaming apps with video/audio rooms, PK battles, gifting, self-hosted LiveKit servers and monthly maintenance.">
+<meta property="og:url" content="https://liveyra.com/">
+<meta property="og:image" content="https://liveyra.com/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://liveyra.com/#org","name":"Liveyra","alternateName":"Liveyra by AT TECH","url":"https://liveyra.com/","logo":"https://liveyra.com/assets/liveyra-logo-512.png","email":"hello@liveyra.com","telephone":"+8801753961944","address":{"@type":"PostalAddress","addressCountry":"BD"},"sameAs":["https://www.facebook.com/liveyra"],"parentOrganization":{"@type":"Organization","name":"AT TECH"},
+  "description":"Liveyra builds, hosts and maintains white-label live streaming apps: video and audio live rooms, PK battles, virtual gifting, self-hosted LiveKit servers and monthly maintenance."},
+ {"@type":"Service","provider":{"@id":"https://liveyra.com/#org"},"serviceType":"Live streaming app development","areaServed":"Worldwide","name":"White-label live streaming app development, hosting and maintenance"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"What does Liveyra do?","acceptedAnswer":{"@type":"Answer","text":"Liveyra builds complete white-label live streaming apps (Android app, admin panel and backend), hosts the real-time video/audio servers, and maintains the app every month."}},
+  {"@type":"Question","name":"Can you take over an existing live streaming app?","acceptedAnswer":{"@type":"Answer","text":"Yes. We redesign existing apps, fix performance problems and migrate real-time communication from services like Agora or ZegoCloud to self-hosted LiveKit servers."}},
+  {"@type":"Question","name":"How much does a live streaming app cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on features, design and expected users. Message us on WhatsApp or Messenger with your requirements and we will send a clear quotation."}},
+  {"@type":"Question","name":"Do you offer monthly maintenance?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our monthly care plan covers monitoring, bug fixes and small updates. New features are quoted separately."}}
+ ]}
+]}
+</script>
+<style>
+:root{--bg:#0B1026;--bg2:#10163A;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);--txt:#EEF0FF;--mut:#A9AED6;--v:#7B2CFF;--p:#FF2D87;--grad:linear-gradient(90deg,#7B2CFF,#FF2D87)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,38,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.brand img{width:38px;height:38px}
+.brand small{font-weight:600;font-size:12px;color:var(--mut);letter-spacing:1px}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--mut)}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#25D366;color:#06210f}
+.btn-g{background:var(--grad);color:#fff;box-shadow:0 10px 30px rgba(255,45,135,.25)}
+.btn-o{border:1px solid var(--line);background:var(--card)}
+.hero{padding:80px 0 60px;background:radial-gradient(700px 420px at 80% 30%,rgba(123,44,255,.25),transparent 70%),radial-gradient(500px 360px at 95% 80%,rgba(255,45,135,.18),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:2px;color:#D9D4FF;background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-size:54px;line-height:1.06;font-weight:900;letter-spacing:-1.5px}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--mut);margin:20px 0 30px;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.phones{position:relative;height:520px}
+.phone{position:absolute;width:230px;border-radius:32px;background:#05060d;padding:8px;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 2px #2a2d40}
+.phone img{width:100%;display:block;border-radius:25px}
+.ph1{left:10px;top:40px;transform:rotate(-6deg)}
+.ph2{right:10px;top:0;transform:rotate(5deg)}
+section{padding:70px 0}
+h2{font-size:36px;font-weight:800;letter-spacing:-.8px;margin-bottom:10px}
+.sub{color:var(--mut);margin-bottom:36px;max-width:640px}
+.trust{padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.trust .wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:center}
+.trust p{font-weight:800;letter-spacing:2px;color:var(--mut);font-size:13px}
+.trust img{height:64px;width:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.feat{display:flex;flex-wrap:wrap;gap:10px}
+.feat span{padding:9px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--grad);align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}
+.step h3{font-size:17px;margin-bottom:6px}.step p{color:var(--mut);font-size:14px}
+.shots{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+.shots .phone{position:static;transform:none;width:220px}
+.shots figcaption{text-align:center;color:var(--mut);font-size:14px;margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{color:var(--mut);margin-top:10px}
+.contact{background:radial-gradient(600px 300px at 50% 0,rgba(123,44,255,.25),transparent 70%);text-align:center}
+.contact .ctas{justify-content:center;margin-top:24px}
+.contact .mail{margin-top:18px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:30}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.phones{height:440px;max-width:420px;margin:0 auto;width:100%}.phone{width:190px}h1{font-size:40px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.links{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><img src="/assets/liveyra-mark.svg" alt="Liveyra logo"><div>Liveyra<br><small>BY AT TECH</small></div></a>
+  <nav class="links"><a href="#services">Services</a><a href="#features">Features</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+  <a class="btn btn-wa" href="https://wa.me/8801753961944?text=Hi%20Liveyra%2C%20I%20want%20to%20discuss%20a%20live%20streaming%20app" target="_blank" rel="noopener">WhatsApp us</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">LIVE STREAMING APP SPECIALISTS</span>
+    <h1>We build, host &amp; maintain <span>live streaming apps</span></h1>
+    <p class="lead">Launch your own white-label live app with video and audio rooms, PK battles and virtual gifting, running on self-hosted LiveKit servers. Already have an app? We redesign, speed it up and maintain it every month.</p>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/8801753961944?text=Hi%20Liveyra%2C%20I%20want%20to%20discuss%20a%20live%20streaming%20app" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+      <a class="btn btn-g" href="https://m.me/liveyra" target="_blank" rel="noopener">Message on Facebook</a>
+      <a class="btn btn-o" href="#services">See services</a>
+    </div>
+  </div>
+  <div class="phones">
+    <div class="phone ph1"><img src="/assets/screen-audio-room.jpg" alt="Audio party room screen from a live streaming app built by our team"></div>
+    <div class="phone ph2"><img src="/assets/screen-start-live.jpg" alt="Start Live screen with video and audio live options"></div>
+  </div>
+</div></section>
+
+<div class="trust"><div class="wrap">
+  <p>WORKED WITH</p>
+  <img src="/assets/client-wish.png" alt="Wish Live Pro">
+  <img src="/assets/client-mit.png" alt="MIT Live">
+  <img src="/assets/client-zozo.png" alt="ZOZO Live">
+  <img src="/assets/client-sb.png" alt="SB Live">
+  <p>&amp; MORE</p>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="sub">One team for the whole life of your live streaming app, from the first build to the servers and monthly care.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">🚀</div><h3>Full app launch</h3><p>White-label Android app, admin panel and backend, branded for you and published on the Play Store.</p></div>
+    <div class="card"><div class="ic">📡</div><h3>Self-hosted LiveKit servers</h3><p>Move from Agora or ZegoCloud to your own LiveKit servers and take control of your real-time video and audio costs.</p></div>
+    <div class="card"><div class="ic">🛠️</div><h3>Monthly maintenance</h3><p>Monitoring, bug fixes and small updates under a simple monthly plan, so your app keeps running.</p></div>
+    <div class="card"><div class="ic">🎨</div><h3>Redesign &amp; speed-up</h3><p>Already live? We refresh the UI, fix slow screens and clean up the code your users touch every day.</p></div>
+    <div class="card"><div class="ic">⚡</div><h3>New features</h3><p>PK battles, gifting, VIP levels, agency and host systems, ranking and more, quoted per feature.</p></div>
+    <div class="card"><div class="ic">☁️</div><h3>Hosting &amp; scaling</h3><p>Server setup, monitoring and scaling plans sized to your real number of live users.</p></div>
+  </div>
+</div></section>
+
+<section id="features" style="background:var(--bg2)"><div class="wrap">
+  <h2>Features your users expect</h2>
+  <p class="sub">Everything a modern live social app needs, built and tested by our team.</p>
+  <div class="feat">
+    <span>Video live rooms</span><span>Audio party rooms</span><span>PK battles</span><span>Virtual gifts &amp; coins</span><span>Host &amp; agency system</span><span>VIP levels</span><span>Ranking &amp; leaderboards</span><span>Chat &amp; inbox</span><span>Feed &amp; posts</span><span>Admin panel</span><span>Push notifications</span><span>Local payment integration</span>
+  </div>
+  <div class="shots" style="margin-top:44px">
+    <figure><div class="phone"><img src="/assets/screen-start-live.jpg" alt="Start Live screen"></div><figcaption>Go live: video or audio</figcaption></figure>
+    <figure><div class="phone"><img src="/assets/screen-audio-room.jpg" alt="Audio party room"></div><figcaption>Audio party room</figcaption></figure>
+    <figure><div class="phone"><img src="/assets/screen-profile.jpg" alt="User profile with VIP and earnings"></div><figcaption>Profile, VIP &amp; earnings</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Clear steps, clear milestones.</p>
+  <div class="steps">
+    <div class="step"><h3>Talk to us</h3><p>Tell us about your app idea or your current app on WhatsApp or Messenger.</p></div>
+    <div class="step"><h3>Get a quotation</h3><p>We share scope, timeline and a clear price with milestone payments.</p></div>
+    <div class="step"><h3>Build &amp; launch</h3><p>We build, test, set up your servers and publish your app.</p></div>
+    <div class="step"><h3>Grow with care</h3><p>Monthly maintenance and new features as your users grow.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:var(--bg2)"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>What does Liveyra do?</summary><p>Liveyra builds complete white-label live streaming apps (Android app, admin panel and backend), hosts the real-time video/audio servers, and maintains the app every month.</p></details>
+  <details><summary>Can you take over an existing live streaming app?</summary><p>Yes. We redesign existing apps, fix performance problems and migrate real-time communication from services like Agora or ZegoCloud to self-hosted LiveKit servers.</p></details>
+  <details><summary>How much does a live streaming app cost?</summary><p>It depends on features, design and expected users. Message us on WhatsApp or Messenger with your requirements and we will send a clear quotation.</p></details>
+  <details><summary>Do you offer monthly maintenance?</summary><p>Yes. Our monthly care plan covers monitoring, bug fixes and small updates. New features are quoted separately.</p></details>
+  <details><summary>Who is behind Liveyra?</summary><p>Liveyra is the live streaming division of AT TECH, a software company from Bangladesh working on backend, mobile and real-time systems.</p></details>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Ready to launch your live app?</h2>
+  <p class="sub" style="margin:10px auto 0">Send us a message. We usually reply the same day.</p>
+  <div class="ctas">
+    <a class="btn btn-wa" href="https://wa.me/8801753961944?text=Hi%20Liveyra%2C%20I%20want%20to%20discuss%20a%20live%20streaming%20app" target="_blank" rel="noopener">💬 WhatsApp: +880 1753-961944</a>
+    <a class="btn btn-g" href="https://m.me/liveyra" target="_blank" rel="noopener">Message on Facebook</a>
+  </div>
+  <p class="mail">Email: <a href="mailto:sales@liveyra.com">sales@liveyra.com</a> · Support: <a href="mailto:support@liveyra.com">support@liveyra.com</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Liveyra · A division of AT TECH · Bangladesh</span>
+  <span><a href="https://www.facebook.com/liveyra" target="_blank" rel="noopener">Facebook</a> · <a href="mailto:hello@liveyra.com">hello@liveyra.com</a></span>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/8801753961944?text=Hi%20Liveyra" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+</body>
+</html>

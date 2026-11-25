@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2CFF"/>
+      <stop offset="1" stop-color="#FF2D87"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FFB020"/>
+    </linearGradient>
+  </defs>
+  <!-- crown -->
+  <path d="M120 112 L136 62 L166 96 L188 50 L210 96 L240 62 L256 112 Z" fill="url(#gold)"/>
+  <circle cx="136" cy="58" r="10" fill="url(#gold)"/>
+  <circle cx="188" cy="44" r="11" fill="url(#gold)"/>
+  <circle cx="240" cy="58" r="10" fill="url(#gold)"/>
+  <!-- L body -->
+  <path d="M168 124 h40 a52 52 0 0 1 52 52 v150 h96 a52 52 0 0 1 52 52 v12 a52 52 0 0 1 -52 52 H168 a52 52 0 0 1 -52 -52 V176 a52 52 0 0 1 52 -52 Z" fill="url(#g)"/>
+  <!-- play -->
+  <path d="M286 196 L286 288 L362 242 Z" fill="#ffffff" fill-opacity="0.95" stroke="#ffffff" stroke-width="14" stroke-linejoin="round"/>
+  <!-- live arcs -->
+  <path d="M380 178 a92 92 0 0 1 0 128" fill="none" stroke="url(#g)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M418 146 a136 136 0 0 1 0 192" fill="none" stroke="url(#g)" stroke-width="22" stroke-linecap="round" opacity="0.85"/>
+</svg>

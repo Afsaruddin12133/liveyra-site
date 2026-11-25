@@ -1,0 +1,20 @@
+# Liveyra
+
+> Liveyra (by AT TECH, Bangladesh) builds, hosts and maintains white-label live streaming apps: video and audio live rooms, PK battles, virtual gifting, host/agency systems, admin panels, and self-hosted LiveKit real-time servers, plus monthly maintenance.
+
+## Services
+- Full white-label live streaming app launch (Android app, admin panel, backend, Play Store publishing)
+- Migration from Agora or ZegoCloud to self-hosted LiveKit servers
+- Managed hosting and scaling of real-time video/audio servers
+- Monthly maintenance (monitoring, bug fixes, small updates)
+- Redesign and performance improvements for existing live apps
+- New features: PK battles, gifting, VIP levels, agency and host systems, ranking
+
+## Worked with
+Wish Live Pro, MIT Live, ZOZO Live, SB Live and others.
+
+## Contact
+- WhatsApp: +880 1753-961944
+- Facebook: https://www.facebook.com/liveyra
+- Email: sales@liveyra.com
+- Website: https://liveyra.com
